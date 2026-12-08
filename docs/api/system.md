@@ -28,7 +28,7 @@ GET /api/app-info
 {
   "version": "0.6.3",
   "branch": "release",
-  "pocketbase": "0.39.7"
+  "pocketbase": "0.43.0"
 }
 ```
 
