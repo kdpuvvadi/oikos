@@ -106,7 +106,7 @@ onMailerSend((e) => {
   }
 
   const response = $http.send({
-    url: "https://api.zeptomail.in/v1.1/email",
+    url: "https://cpaas.zoho.in/v1.1/email",
     method: "POST",
     headers: {
       "Accept": "application/json",
